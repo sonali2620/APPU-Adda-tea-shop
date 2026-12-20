@@ -1,0 +1,51 @@
+.floating-call {
+  position: fixed;
+  right: 22px;
+  bottom: 22px;
+  z-index: 150;
+  width: 58px;
+  height: 58px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.floating-call__pulse {
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  background-color: var(--saffron);
+  pointer-events: none;
+}
+
+.floating-call__btn {
+  position: relative;
+  width: 58px;
+  height: 58px;
+  border-radius: 50%;
+  background-color: var(--saffron);
+  color: var(--brown);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 10px 24px rgba(244, 163, 0, 0.38);
+}
+
+.floating-call__emoji {
+  font-size: 1.55rem;
+  line-height: 1;
+}
+
+@media (max-width: 768px) {
+  .floating-call {
+    right: 16px;
+    bottom: 16px;
+    width: 54px;
+    height: 54px;
+  }
+
+  .floating-call__btn {
+    width: 54px;
+    height: 54px;
+  }
+}
